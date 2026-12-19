@@ -9,43 +9,58 @@
 ![Windows x64](https://img.shields.io/badge/platform-Windows_10%2F11_x64-0078D4)
 ![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-FCC624)
 ![Android 8+](https://img.shields.io/badge/platform-Android_8%2B-3DDC84)
-[![Release: 3.5.5 Beta](https://img.shields.io/badge/release-3.5.5_Beta-8b5cf6)](https://github.com/versadness/SadnessVPN/releases/tag/v3.5.5-beta)
+[![Release: 3.5.6 Beta](https://img.shields.io/badge/release-3.5.6_Beta-8b5cf6)](https://github.com/versadness/SadnessVPN/releases/tag/v3.5.6-beta)
 
 VPN-клиент для Windows, Linux и Android с подписками, TUN, маршрутизацией отдельных приложений через разные серверы и стеклянным интерфейсом Electron.
 
-## Скачать 3.5.5 Beta
+## Скачать 3.5.6 Beta
 
-### [Скачать Setup.exe 3.5.5 для Windows x64 · около 163 МиБ](https://github.com/versadness/SadnessVPN/releases/download/v3.5.5-beta/SadnessVPN-3.5.5-Setup-x64.exe)
+### [Скачать Setup.exe 3.5.6 для Windows x64 · около 157 МиБ](https://github.com/versadness/SadnessVPN/releases/download/v3.5.6-beta/SadnessVPN-3.5.6-Setup-x64.exe)
 
-[Контрольные суммы Windows](https://github.com/versadness/SadnessVPN/releases/download/v3.5.5-beta/SHA256SUMS-3.5.5-windows.txt) · [Страница выпуска](https://github.com/versadness/SadnessVPN/releases/tag/v3.5.5-beta)
+Альтернативный установщик той же версии: [SadnessVPN-3.5.6-Setup-x64.msi · 157 МиБ](https://github.com/versadness/SadnessVPN/releases/download/v3.5.6-beta/SadnessVPN-3.5.6-Setup-x64.msi).
 
-На Windows установите 3.5.5 вручную поверх текущей версии. Перед установкой отключите VPN и закройте приложение через трей.
+[Контрольные суммы Windows](https://github.com/versadness/SadnessVPN/releases/download/v3.5.6-beta/SHA256SUMS-3.5.6-windows.txt) · [Страница выпуска](https://github.com/versadness/SadnessVPN/releases/tag/v3.5.6-beta)
 
-### Linux x86_64 (Beta) · 3.5.5
+На Windows установите 3.5.6 вручную поверх текущей версии. Перед установкой отключите VPN и закройте приложение через трей.
+
+### Linux x86_64 (Beta) · 3.5.6
 
 | Система | Скачать | Установка |
 |---|---|---|
-| Ubuntu / Debian / Mint | [`.deb` · 103 МиБ](https://github.com/versadness/SadnessVPN/releases/download/v3.5.5-beta/SadnessVPN-3.5.5-linux-amd64.deb) | `sudo apt install ./SadnessVPN-3.5.5-linux-amd64.deb` |
-| Fedora | [`.rpm` · 103 МиБ](https://github.com/versadness/SadnessVPN/releases/download/v3.5.5-beta/SadnessVPN-3.5.5-linux-x86_64.rpm) | `sudo dnf install ./SadnessVPN-3.5.5-linux-x86_64.rpm` |
-| Arch / Manjaro | [`.pacman` · 103 МиБ](https://github.com/versadness/SadnessVPN/releases/download/v3.5.5-beta/SadnessVPN-3.5.5-linux-x64.pacman) | `sudo pacman -U SadnessVPN-3.5.5-linux-x64.pacman` |
-| Bazzite и другие системы | [`AppImage` · 146 МиБ](https://github.com/versadness/SadnessVPN/releases/download/v3.5.5-beta/SadnessVPN-3.5.5-linux-x86_64.AppImage) | `chmod +x` и запустить |
+| Ubuntu / Debian / Mint | [`.deb` · 95 МиБ](https://github.com/versadness/SadnessVPN/releases/download/v3.5.6-beta/SadnessVPN-3.5.6-linux-amd64.deb) | `sudo apt install ./SadnessVPN-3.5.6-linux-amd64.deb` |
+| Fedora | [`.rpm` · 95 МиБ](https://github.com/versadness/SadnessVPN/releases/download/v3.5.6-beta/SadnessVPN-3.5.6-linux-x86_64.rpm) | `sudo dnf install ./SadnessVPN-3.5.6-linux-x86_64.rpm` |
+| Arch / Manjaro | [`.pacman` · 95 МиБ](https://github.com/versadness/SadnessVPN/releases/download/v3.5.6-beta/SadnessVPN-3.5.6-linux-x64.pacman) | `sudo pacman -U SadnessVPN-3.5.6-linux-x64.pacman` |
+| Bazzite и другие системы | [`AppImage` · 134 МиБ](https://github.com/versadness/SadnessVPN/releases/download/v3.5.6-beta/SadnessVPN-3.5.6-linux-x86_64.AppImage) | `chmod +x` и запустить |
 
-[Контрольные суммы Linux](https://github.com/versadness/SadnessVPN/releases/download/v3.5.5-beta/SHA256SUMS-3.5.5-linux.txt)
+[Контрольные суммы Linux](https://github.com/versadness/SadnessVPN/releases/download/v3.5.6-beta/SHA256SUMS-3.5.6-linux.txt)
 
-### Android 8+ и Android TV (Beta) · 1.5.4
+### Android 8+ и Android TV (Beta) · 1.5.5 (Xray-Rust, тестовая сборка)
 
-| Телефон | Скачать |
+> [!NOTE]
+> Для прямой установки и проверки нового ядра **Xray-Rust** используйте подписанные debug-сборки ниже — они ставятся рядом с `1.5.4` и не затрагивают автообновление. Релизные неподписанные `*-unsigned.apk` также приложены на странице выпуска и ожидают подписи релизным ключом. Предыдущий подписанный релиз **1.5.4** остаётся доступен в [`android-v1.5.4-beta`](https://github.com/versadness/SadnessVPN/releases/tag/android-v1.5.4-beta).
+
+| Устройство | Скачать (тест рядом с 1.5.4) |
 |---|---|
-| Почти все современные телефоны и ТВ-приставки (64-битный ARM) | [`SadnessVPN-Android-1.5.4-beta-arm64.apk` · 18 МиБ](https://github.com/versadness/SadnessVPN/releases/download/android-v1.5.4-beta/SadnessVPN-Android-1.5.4-beta-arm64.apk) |
-| Старые 32-битные телефоны и недорогие приставки (ARMv7) | [`SadnessVPN-Android-1.5.4-beta-armv7.apk` · 19 МиБ](https://github.com/versadness/SadnessVPN/releases/download/android-v1.5.4-beta/SadnessVPN-Android-1.5.4-beta-armv7.apk) |
+| Почти все современные телефоны и ТВ-приставки (64-битный ARM) | [`SadnessVPN-Android-1.5.5-arm64-debug.apk` · 33 МиБ](https://github.com/versadness/SadnessVPN/releases/download/android-v1.5.5-beta/SadnessVPN-Android-1.5.5-arm64-debug.apk) |
+| Старые 32-битные телефоны и недорогие приставки (ARMv7) | [`SadnessVPN-Android-1.5.5-armv7-debug.apk` · 31 МиБ](https://github.com/versadness/SadnessVPN/releases/download/android-v1.5.5-beta/SadnessVPN-Android-1.5.5-armv7-debug.apk) |
+| Эмуляторы и x86_64-устройства | [`SadnessVPN-Android-1.5.5-x86_64-debug.apk` · 34 МиБ](https://github.com/versadness/SadnessVPN/releases/download/android-v1.5.5-beta/SadnessVPN-Android-1.5.5-x86_64-debug.apk) |
 
-Подписки, WireGuard и AmneziaWG, российские сайты напрямую, блокировка рекламы, лучший сервер, раздача по Wi-Fi, кнопка в шторке, живой фон главного экрана, трафик по приложениям, встроенный Telegram-прокси, резервная копия, Android TV и обновление внутри приложения; root не нужен. [Описание Android-версии](https://github.com/versadness/SadnessVPN/releases/tag/android-v1.5.4-beta)
+Подписки, WireGuard и AmneziaWG, российские сайты напрямую, блокировка рекламы, лучший сервер, раздача по Wi-Fi, кнопка в шторке, живой фон главного экрана, трафик по приложениям, встроенный Telegram-прокси, резервная копия, Android TV и обновление внутри приложения; root не нужен. [Описание Android 1.5.5 Beta](https://github.com/versadness/SadnessVPN/releases/tag/android-v1.5.5-beta) · [Android 1.5.4 Beta](https://github.com/versadness/SadnessVPN/releases/tag/android-v1.5.4-beta)
 
-[Описание версии 3.5.5](https://github.com/versadness/SadnessVPN/releases/tag/v3.5.5-beta) · [Описание 3.4.0](https://github.com/versadness/SadnessVPN/releases/tag/v3.4.0-beta) · [Все версии](https://github.com/versadness/SadnessVPN/releases)
+[Описание версии 3.5.6](https://github.com/versadness/SadnessVPN/releases/tag/v3.5.6-beta) · [Описание 3.5.5](https://github.com/versadness/SadnessVPN/releases/tag/v3.5.5-beta) · [Все версии](https://github.com/versadness/SadnessVPN/releases)
 
-Файл **`SadnessVPN-3.5.5-Setup-x64.exe`** — однофайловый установщик с иконкой приложения и полным MSI внутри. Mihomo, Electron и необходимые компоненты уже включены; WebView2 отдельно скачивать не требуется. Пакеты Linux тоже самодостаточны.
+Файл **`SadnessVPN-3.5.6-Setup-x64.exe`** — однофайловый установщик с иконкой приложения и полным MSI внутри. Чистое Rust-ядро **Xray-Rust 0.11.0**, Zapret `2.0.0`, TGWS Proxy `v1.12.0`, Electron и необходимые компоненты уже включены; WebView2 отдельно скачивать не требуется. Пакеты Linux тоже самодостаточны.
 
 Архивы **Source code** на странице релиза — снимки репозитория дистрибутивов, а не установщики клиента.
+
+## Что нового в 3.5.6
+
+- **Новое ядро Xray-Rust 0.11.0 (Xray-core v26.11.9):** полный переход с Mihomo на чистое Rust-ядро на Windows, Linux и Android с поддержкой VLESS, Reality, XHTTP, Hysteria 2, VMess, Shadowsocks, Trojan и WireGuard. Ускорен старт и подключение: убран лишний предварительный запуск и задержки, добавлено кэширование и параллельный DNS.
+- **Zapret 2.0.0 (`winws2.exe`):** обновлены движок, Lua-скрипты и списки до Flowseal `2.0.0`. Доступны **24 профиля**, включая `ALT 14` и `Fake TLS Auto ALT 4`, а также селектор `YouTube WS`.
+- **Совместимость с отдельно запущенным Zapret:** фильтр DPI-фейков на приёме Wintun в ядре + автоматическая приостановка и восстановление внешнего Zapret (`ExternalZapretGuard`) и добавление исключений в `ipset-exclude-user.txt`.
+- **Telegram WS Proxy v1.12.0:** обновлены все модули `engine/tgws/`, включена поддержка HTTP/2 Cloudflare media fallback.
+- **Переключатель `ai-sni-proxy` в AI-DNS:** включение и выключение одной кнопкой прямо в настройках DNS с автоматическим бэкапом файла `hosts` и встроенным списком доменов.
+- **Интерфейс:** исправлена битая иконка флага сервера при переключении VPN, убрано всплывающее окно подтверждения при нажатии «Добавить набор».
 
 ## Что нового в 3.5.5
 
@@ -221,7 +236,7 @@ VPN-клиент для Windows, Linux и Android с подписками, TUN, 
 
 - Раздельные группы серверов и подписок.
 - VLESS, VMess, XHTTP, TLS/Reality, Shadowsocks, Trojan, Hysteria 2, WireGuard и AmneziaWG — в пределах возможностей сервера и ядра.
-- Mihomo — единственное ядро для прокси-протоколов, TUN и WireGuard; AmneziaWG работает через собственную службу.
+- Xray-Rust (`0.11.0`, Xray-core `v26.11.9`) — основное ядро для прокси-протоколов, TUN и WireGuard; AmneziaWG работает через собственную службу.
 - TUN и локальные SOCKS5/HTTP-порты.
 - Маршрутизация по приложениям, доменам, GeoSite, GeoIP и IP-CIDR.
 - Одновременное назначение разных серверов разным приложениям.
@@ -235,7 +250,7 @@ VPN-клиент для Windows, Linux и Android с подписками, TUN, 
 
 1. Используйте Windows 10/11 x64.
 2. Отключите VPN и полностью закройте клиент, включая значок в трее.
-3. Скачайте `SadnessVPN-3.5.5-Setup-x64.exe` только из Assets официального релиза.
+3. Скачайте `SadnessVPN-3.5.6-Setup-x64.exe` только из Assets официального релиза.
 4. Запустите файл и подтвердите системный запрос, если доверяете источнику.
 5. После установки запускайте Sadness VPN через созданный ярлык.
 
@@ -267,18 +282,23 @@ VPN-клиент для Windows, Linux и Android с подписками, TUN, 
 
 | Файл | Размер, байт | SHA256 |
 |---|---|---|
-| `SadnessVPN-3.5.5-Setup-x64.exe` (версия **3.5.5.0**) | 170 710 551 | `b0ce1911f287222a09d78f1e4c7313b0d1aba9dce65431e6b7ca261b7ffa61c0` |
-| `SadnessVPN-3.5.5-linux-amd64.deb` | 108 446 700 | `b9e59dec8935473d8d86f9d09048b02388ed0da0a2115197e48657811de0b82b` |
-| `SadnessVPN-3.5.5-linux-x86_64.rpm` | 108 304 489 | `f246116167b7622ea5ece20c4d593cd4690c9ef6422021620775f1a798a08d63` |
-| `SadnessVPN-3.5.5-linux-x64.pacman` | 108 479 116 | `d6257211586464201291d8c504154d409f2303165cfe682c2a5f69b9b9228d22` |
-| `SadnessVPN-3.5.5-linux-x86_64.AppImage` | 152 678 812 | `b42eb7bebde19b56d2f022e578fde36645c62649ce7f431eaa4686dfd9e2e63e` |
-| `SadnessVPN-Android-1.5.4-beta-arm64.apk` | 18 895 183 | `65ae5fc5facb8e8cbe941e7d85999334afb7215df48e607df8c0c60182f79ba7` |
-| `SadnessVPN-Android-1.5.4-beta-armv7.apk` | 19 533 985 | `59419dde6bab814f364959efec2fecb71fe694b61689cc67ff25d2ca3f9c459a` |
+| `SadnessVPN-3.5.6-Setup-x64.exe` (версия **3.5.6**) | 164 267 543 | `aee7f7e429299c5040cf46074b4b2c979bdf8179b709dbb8f14446063fb33ca9` |
+| `SadnessVPN-3.5.6-Setup-x64.msi` | 164 171 776 | `2fa58a68d2b5298e0b555b944189709647284f5898d9b4fdbed2060342cb4f00` |
+| `SadnessVPN-3.5.6-linux-amd64.deb` | 99 595 424 | `f6d10ce2cd7eec79958a48e7172da9b6bf95b399e6d4f2e9f8328b190abfd6ca` |
+| `SadnessVPN-3.5.6-linux-x86_64.rpm` | 99 449 201 | `11cffd7712d3675fe6d565b50ed13cd4868de1c7d63d845b63b8f9c35c9d7d8f` |
+| `SadnessVPN-3.5.6-linux-x64.pacman` | 99 637 944 | `4f681f144a8771348bea84e8f54af266fce76fce61011535e7c05140432c27e2` |
+| `SadnessVPN-3.5.6-linux-x86_64.AppImage` | 140 816 522 | `6bd46b5b684691fb2686b0a2ceb25c45e765b7a093b2fd517b1d60a65709e2fa` |
+| `SadnessVPN-Android-1.5.5-arm64-debug.apk` | 34 121 721 | `f565dc7ae1f58f07f7f19ceca3a0af912026df0c3755181e817b4293fa6e4de2` |
+| `SadnessVPN-Android-1.5.5-armv7-debug.apk` | 32 724 359 | `fb73efab745056ac04c029d86f4a71df0c7d54f96d24901f9e7cfc9ec9c3aa45` |
+| `SadnessVPN-Android-1.5.5-x86_64-debug.apk` | 35 201 516 | `9bfa54e6cdc715536434679a67c7913577d3ccb42cc9706d17ebda492c85c761` |
+| `SadnessVPN-Android-1.5.5-beta-arm64-unsigned.apk` | 14 706 278 | `d77fb85d36e4f46b76ff9d97891b9c468a044bab704017bef8c121f48e7ef56b` |
+| `SadnessVPN-Android-1.5.5-beta-armv7-unsigned.apk` | 13 541 768 | `0f0ba7a6a72ddb1664c1a79a39c3101e072d6f2257f7e7e8562d2edbc0ab2a04` |
+| `SadnessVPN-Android-1.5.5-beta-x86_64-unsigned.apk` | 15 455 081 | `a86f158b4dddc141b31a4aa4150521f8bb614cc3e5c38d9f630f51c358c78933` |
 
 Проверка в PowerShell:
 
 ```powershell
-Get-FileHash -LiteralPath '.\SadnessVPN-3.5.5-Setup-x64.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\SadnessVPN-3.5.6-Setup-x64.exe' -Algorithm SHA256
 ```
 
 На Linux: `sha256sum <файл>`.

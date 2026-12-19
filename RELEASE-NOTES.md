@@ -1,5 +1,18 @@
 # Заметки о выпусках
 
+## Что нового в 3.5.6
+
+- **Ядро Xray-Rust 0.11.0 (Xray-core v26.11.9):** переход с Mihomo на чистое Rust-ядро на Windows, Linux и Android с поддержкой VLESS, Reality, XHTTP, Hysteria 2, VMess, Shadowsocks, Trojan и WireGuard. Ускорено подключение, добавлено кэширование и параллельный DNS.
+- **Zapret 2.0.0 (`winws2.exe`):** обновлены движок, Lua-скрипты и списки до Flowseal `2.0.0`. Доступны **24 профиля**, включая `ALT 14` и `Fake TLS Auto ALT 4`, и селектор `YouTube WS`.
+- **Работа с отдельно запущенным Zapret:** фильтр DPI-фейков на приёме Wintun в ядре, автоматическая приостановка и восстановление внешнего Zapret (`ExternalZapretGuard`) и исключения в `ipset-exclude-user.txt`.
+- **Telegram WS Proxy v1.12.0:** обновлены все модули `engine/tgws/`, включён HTTP/2 Cloudflare media fallback (`httpx`/`h2`).
+- **AI-DNS и `ai-sni-proxy`:** переключатель одной кнопкой прямо в настройках DNS (управление `hosts` с бэкапом и встроенным списком доменов).
+- **Интерфейс:** исправлена битая иконка флага при переключении VPN, убрано окно подтверждения на кнопке «Добавить набор».
+
+[Установщики Windows и Linux](https://github.com/versadness/SadnessVPN/releases/tag/v3.5.6-beta) · [Android 1.5.5 Beta (Xray-Rust)](https://github.com/versadness/SadnessVPN/releases/tag/android-v1.5.5-beta).
+
+---
+
 ## Что нового в 3.5.5
 
 - **AI-DNS:** Gemini и его DNS-запросы идут через выбранный VPN-сервер с Google DNS-over-HTTPS. Режим включается перед подключением.
