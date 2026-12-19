@@ -34,16 +34,18 @@ VPN-клиент для Windows, Linux и Android с подписками, TUN, 
 
 [Контрольные суммы Linux](https://github.com/versadness/SadnessVPN/releases/download/v3.5.6-beta/SHA256SUMS-3.5.6-linux.txt)
 
-### Android 8+ и Android TV (Beta) · 1.5.5 (Xray-Rust, тестовая сборка)
+### Android 8+ и Android TV (Beta) · 1.5.5 (Xray-Rust)
 
-> [!NOTE]
-> Для прямой установки и проверки нового ядра **Xray-Rust** используйте подписанные debug-сборки ниже — они ставятся рядом с `1.5.4` и не затрагивают автообновление. Релизные неподписанные `*-unsigned.apk` также приложены на странице выпуска и ожидают подписи релизным ключом. Предыдущий подписанный релиз **1.5.4** остаётся доступен в [`android-v1.5.4-beta`](https://github.com/versadness/SadnessVPN/releases/tag/android-v1.5.4-beta).
+> [!IMPORTANT]
+> **Автообновление восстановлено с новым ключом подписи.** При переходе с `1.5.4` нужно один раз удалить `1.5.4` и установить `1.5.5` вручную (сохраните резервную копию!). Начиная с `1.5.5`, обновления снова ставятся автоматически поверх.
 
-| Устройство | Скачать (тест рядом с 1.5.4) |
+| Устройство | Скачать |
 |---|---|
-| Почти все современные телефоны и ТВ-приставки (64-битный ARM) | [`SadnessVPN-Android-1.5.5-arm64-debug.apk` · 33 МиБ](https://github.com/versadness/SadnessVPN/releases/download/android-v1.5.5-beta/SadnessVPN-Android-1.5.5-arm64-debug.apk) |
-| Старые 32-битные телефоны и недорогие приставки (ARMv7) | [`SadnessVPN-Android-1.5.5-armv7-debug.apk` · 31 МиБ](https://github.com/versadness/SadnessVPN/releases/download/android-v1.5.5-beta/SadnessVPN-Android-1.5.5-armv7-debug.apk) |
-| Эмуляторы и x86_64-устройства | [`SadnessVPN-Android-1.5.5-x86_64-debug.apk` · 34 МиБ](https://github.com/versadness/SadnessVPN/releases/download/android-v1.5.5-beta/SadnessVPN-Android-1.5.5-x86_64-debug.apk) |
+| Почти все современные телефоны и ТВ-приставки (64-битный ARM) | [`SadnessVPN-Android-1.5.5-beta-arm64.apk` · 14 МиБ](https://github.com/versadness/SadnessVPN/releases/download/android-v1.5.5-beta/SadnessVPN-Android-1.5.5-beta-arm64.apk) |
+| Старые 32-битные телефоны и недорогие приставки (ARMv7) | [`SadnessVPN-Android-1.5.5-beta-armv7.apk` · 13 МиБ](https://github.com/versadness/SadnessVPN/releases/download/android-v1.5.5-beta/SadnessVPN-Android-1.5.5-beta-armv7.apk) |
+| Эмуляторы и x86_64-устройства | [`SadnessVPN-Android-1.5.5-beta-x86_64.apk` · 15 МиБ](https://github.com/versadness/SadnessVPN/releases/download/android-v1.5.5-beta/SadnessVPN-Android-1.5.5-beta-x86_64.apk) |
+
+[Контрольные суммы Android](https://github.com/versadness/SadnessVPN/releases/download/android-v1.5.5-beta/SHA256SUMS-1.5.5-android.txt)
 
 Подписки, WireGuard и AmneziaWG, российские сайты напрямую, блокировка рекламы, лучший сервер, раздача по Wi-Fi, кнопка в шторке, живой фон главного экрана, трафик по приложениям, встроенный Telegram-прокси, резервная копия, Android TV и обновление внутри приложения; root не нужен. [Описание Android 1.5.5 Beta](https://github.com/versadness/SadnessVPN/releases/tag/android-v1.5.5-beta) · [Android 1.5.4 Beta](https://github.com/versadness/SadnessVPN/releases/tag/android-v1.5.4-beta)
 
@@ -61,6 +63,7 @@ VPN-клиент для Windows, Linux и Android с подписками, TUN, 
 - **Telegram WS Proxy v1.12.0:** обновлены все модули `engine/tgws/`, включена поддержка HTTP/2 Cloudflare media fallback.
 - **Переключатель `ai-sni-proxy` в AI-DNS:** включение и выключение одной кнопкой прямо в настройках DNS с автоматическим бэкапом файла `hosts` и встроенным списком доменов.
 - **Интерфейс:** исправлена битая иконка флага сервера при переключении VPN, убрано всплывающее окно подтверждения при нажатии «Добавить набор».
+- **Автообновление восстановлено:** выпущены новые ключи подписи для Windows (Ed25519) и Android (APK v2). После разовой ручной установки `3.5.6` / `1.5.5` следующие версии будут приходить автоматически.
 
 ## Что нового в 3.5.5
 
@@ -282,18 +285,15 @@ VPN-клиент для Windows, Linux и Android с подписками, TUN, 
 
 | Файл | Размер, байт | SHA256 |
 |---|---|---|
-| `SadnessVPN-3.5.6-Setup-x64.exe` (версия **3.5.6**) | 164 267 543 | `aee7f7e429299c5040cf46074b4b2c979bdf8179b709dbb8f14446063fb33ca9` |
-| `SadnessVPN-3.5.6-Setup-x64.msi` | 164 171 776 | `2fa58a68d2b5298e0b555b944189709647284f5898d9b4fdbed2060342cb4f00` |
+| `SadnessVPN-3.5.6-Setup-x64.exe` (версия **3.5.6**) | 164 271 639 | `00a47acc5baa7b90b6729c15217617c22bb9ef9fa0f4293e6f6f536c361a6fa6` |
+| `SadnessVPN-3.5.6-Setup-x64.msi` | 164 175 872 | `ee55d5e7f05c3a2996d8bed36ef51f37c3c5ab2a960767a666b832fa378888a6` |
 | `SadnessVPN-3.5.6-linux-amd64.deb` | 99 595 424 | `f6d10ce2cd7eec79958a48e7172da9b6bf95b399e6d4f2e9f8328b190abfd6ca` |
 | `SadnessVPN-3.5.6-linux-x86_64.rpm` | 99 449 201 | `11cffd7712d3675fe6d565b50ed13cd4868de1c7d63d845b63b8f9c35c9d7d8f` |
 | `SadnessVPN-3.5.6-linux-x64.pacman` | 99 637 944 | `4f681f144a8771348bea84e8f54af266fce76fce61011535e7c05140432c27e2` |
 | `SadnessVPN-3.5.6-linux-x86_64.AppImage` | 140 816 522 | `6bd46b5b684691fb2686b0a2ceb25c45e765b7a093b2fd517b1d60a65709e2fa` |
-| `SadnessVPN-Android-1.5.5-arm64-debug.apk` | 34 121 721 | `f565dc7ae1f58f07f7f19ceca3a0af912026df0c3755181e817b4293fa6e4de2` |
-| `SadnessVPN-Android-1.5.5-armv7-debug.apk` | 32 724 359 | `fb73efab745056ac04c029d86f4a71df0c7d54f96d24901f9e7cfc9ec9c3aa45` |
-| `SadnessVPN-Android-1.5.5-x86_64-debug.apk` | 35 201 516 | `9bfa54e6cdc715536434679a67c7913577d3ccb42cc9706d17ebda492c85c761` |
-| `SadnessVPN-Android-1.5.5-beta-arm64-unsigned.apk` | 14 706 278 | `d77fb85d36e4f46b76ff9d97891b9c468a044bab704017bef8c121f48e7ef56b` |
-| `SadnessVPN-Android-1.5.5-beta-armv7-unsigned.apk` | 13 541 768 | `0f0ba7a6a72ddb1664c1a79a39c3101e072d6f2257f7e7e8562d2edbc0ab2a04` |
-| `SadnessVPN-Android-1.5.5-beta-x86_64-unsigned.apk` | 15 455 081 | `a86f158b4dddc141b31a4aa4150521f8bb614cc3e5c38d9f630f51c358c78933` |
+| `SadnessVPN-Android-1.5.5-beta-arm64.apk` | 14 718 566 | `73b71ee57cae846e4e15b0d40d1275b8054ac492ec0162c6e9cebeaa32e0eb7e` |
+| `SadnessVPN-Android-1.5.5-beta-armv7.apk` | 13 554 056 | `e802e11ae5cf82bbdcd5f4bbe742d6f26c7b9e53adf5b83756cb3e14c0f74dcb` |
+| `SadnessVPN-Android-1.5.5-beta-x86_64.apk` | 15 467 369 | `89833cc43616cab472f30ef161c7661667f258fb9f2a4d9b4a9e13330071e2c0` |
 
 Проверка в PowerShell:
 

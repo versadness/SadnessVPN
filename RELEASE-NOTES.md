@@ -8,6 +8,7 @@
 - **Telegram WS Proxy v1.12.0:** обновлены все модули `engine/tgws/`, включён HTTP/2 Cloudflare media fallback (`httpx`/`h2`).
 - **AI-DNS и `ai-sni-proxy`:** переключатель одной кнопкой прямо в настройках DNS (управление `hosts` с бэкапом и встроенным списком доменов).
 - **Интерфейс:** исправлена битая иконка флага при переключении VPN, убрано окно подтверждения на кнопке «Добавить набор».
+- **Автообновление:** восстановлено с новыми ключами подписи Windows (Ed25519) и Android (APK v2); после разовой ручной установки `3.5.6` / `1.5.5` следующие версии обновляются автоматически.
 
 [Установщики Windows и Linux](https://github.com/versadness/SadnessVPN/releases/tag/v3.5.6-beta) · [Android 1.5.5 Beta (Xray-Rust)](https://github.com/versadness/SadnessVPN/releases/tag/android-v1.5.5-beta).
 
