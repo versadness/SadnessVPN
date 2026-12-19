@@ -2,6 +2,7 @@
 
 ## Что нового в 3.5.6
 
+- **Исправлен сбой запуска Xray-Rust на VLESS/Trojan без TLS:** жёсткий отказ заменён на предупреждение (как в официальном Xray-core v26), а битые второстепенные серверы пула изолируются и отбрасываются с предупреждением, не роняя подключение к выбранному серверу.
 - **Нативная поддержка TLS 1.3 ECH в Xray-Rust для Hysteria 2 (`ech-opts`):** возвращены все серверы HY2 ECH из подписок (например, `Remnawave`) на Windows, Linux и Android.
 - **Ядро Xray-Rust 0.11.0 (Xray-core v26.11.9):** переход с Mihomo на чистое Rust-ядро на Windows, Linux и Android с поддержкой VLESS, Reality, XHTTP, Hysteria 2, VMess, Shadowsocks, Trojan и WireGuard. Ускорено подключение, добавлено кэширование и параллельный DNS.
 - **Android 1.5.6 (`libsadness_rust.so`):** замена C-лаунчера на общую Rust-библиотеку `sadness-android-core` (разбор подписок, share-ссылок, WireGuard, AI-SNI и AI-конфига), AI-DNS (Gemini / AI Studio через VPN + Google DoH) и переключатель `AI SNI Proxy (84.38.189.217)` без root.
