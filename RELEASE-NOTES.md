@@ -1,5 +1,19 @@
 # Заметки о выпусках
 
+## Что нового в 3.5.8
+
+- **Обновлены номера сборок:** Windows/Linux **`3.5.8`**, Android **`1.5.8`** (`versionCode 16`).
+- **Исправлено ложное переключение с рабочего сервера:** убран глобальный `observatory`-опрос всех серверов каждые 30 секунд. Новый `FailoverSupervisor` подавляет переключение при активном входящем трафике (≥ 1 КБ), требует 3 подтверждённых отказа по двум URL (`gstatic` + `cloudflare`), не переключает при полном отсутствии сети и требует 2 подтверждения для возврата на выбранный сервер.
+- **Фиксация выбора до `core.start()`** и корректные ответы `/proxies/backup` и `/proxies/manual` (включая `autoBest`).
+- **XHTTP / TLS:** полная передача kebab-case параметров `xhttp-opts` и `reuse-settings → xmux`; SHA-256 `fingerprint` больше не утекает в uTLS `client-fingerprint`.
+- **PC ping loop:** успешный `tunnel_ping` сбрасывает ложный статус блокировки и не вызывает `_recheck_route()`.
+- **Android `1.5.8`:** ручные редиректы `http ↔ https` при обновлении подписок, Clash YAML перед share-ссылками, верхний регистр схем, выравнивание `TUN_ADDRESS 198.18.0.2` / `TUN_DNS 198.18.0.1`, `ACTION_RELOAD` для фонового обновления подписок (Android 12+), Wi-Fi раздача (отдельный hotspot listener без пароля на IP шлюза), `autoBest`, защита `isNull()` в `Updates`/`RustCore`, `reloadFromStore()` в `onResume()`, фикс `AppsMode.ALL`, закрытие клиентского сокета `TgWsProxy`, сохранение `default-nameserver` Smart DNS при `geminiDns`, подсветка активного сервера по `routeServerId`, PBKDF2 / `.conf` на `Dispatchers.IO`, keep-правила ProGuard для `RustCore`.
+- **Автообновление Windows `3.5.7 → 3.5.8`:** проверено локально по подписи Ed25519 (`upgrade_rc=0`, `DisplayVersion=3.5.8`).
+
+[Установщики Windows и Linux](https://github.com/versadness/SadnessVPN/releases/tag/v3.5.8-beta) · [Android 1.5.8 Beta](https://github.com/versadness/SadnessVPN/releases/tag/android-v1.5.8-beta).
+
+---
+
 ## Что нового в 3.5.7
 
 - **Обновлены номера сборок:** Windows/Linux **`3.5.7`**, Android **`1.5.7`** (`versionCode 15`).
